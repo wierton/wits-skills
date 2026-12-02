@@ -1,0 +1,9 @@
+{
+  "user": "tester",
+  "host": "",
+  "port": 22,
+  "workDir": "/home/tester/remote-tests",
+  "python": "python3",
+  "envFile": "",
+  "timeoutSeconds": 60
+}
